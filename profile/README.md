@@ -1,3 +1,5 @@
+<img width="150" height="150" alt="daan doom (1)" src="https://github.com/user-attachments/assets/b67cdc6b-15fc-4fa1-a8b0-db8d221746ad" />
+
 # VecGrep
 
 **Cursor-style semantic code search as an MCP plugin for Claude Code.**
