@@ -30,3 +30,5 @@ Then just talk to Claude — it calls VecGrep automatically when you ask about y
 | Repo | Description |
 |---|---|
 | [VecGrep/VecGrep](https://github.com/VecGrep/VecGrep) | Core MCP server and CLI |
+| [VecGrep/action](https://github.com/VecGrep/action) | GitHub Action — index PRs, validate patterns, detect duplicates |
+| [VecGrep/docs](https://github.com/VecGrep/docs) | Documentation (Mintlify) |
